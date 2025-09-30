@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project Title</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes view-control-buttons">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-library-hall-26">
+        <li class="text">Library Hall </li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-outer-library21">
+        <li class="text">Outer Library</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-hall2-25">
+        <li class="text">Hall 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-hall1-24">
+        <li class="text">Hall1 24</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-aidrc-27">
+        <li class="text">AIDRC </li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-airds-hall-28">
+        <li class="text">AIDRC hall</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-library1-22">
+        <li class="text">Library 22</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-library2-23">
+        <li class="text">Library 23</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-airdrc-hall-2--30">
+        <li class="text">AIDRC Hall 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-electrical-lab---29">
+        <li class="text">Electrical Lab 29</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-sudhanshu-hall-1--31">
+        <li class="text">Lab Hall 1 31</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-electrical-lab2---32">
+        <li class="text">Electrical Lab</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-safia-33">
+        <li class="text">Safia 33</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-parking-34">
+        <li class="text">Parking 34</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-incubator-hall-35">
+        <li class="text">Incubator hall-35</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-reception-36">
+        <li class="text">Reception-36</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-street-reception--37">
+        <li class="text">Street Reception -37</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-street-besedka--38">
+        <li class="text">Street Alcove -38</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-entrance-2-42">
+        <li class="text">Entrance 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-sport-hall---39">
+        <li class="text">Sport Hall </li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-sport-hall-2--40">
+        <li class="text">Sport</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-entrance---41">
+        <li class="text">Entrance 41</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
