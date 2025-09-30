@@ -1,16 +1,8 @@
 {
-  "version": 2,
-  "public": true,
-  "builds": [
+  "rewrites": [
     {
-      "src": "app-files/**",
-      "use": "@vercel/static"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/app-files/$1"
+      "source": "/(.*)",
+      "destination": "/app-files/$1"
     }
   ]
 }
